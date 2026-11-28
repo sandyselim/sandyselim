@@ -144,6 +144,8 @@ This project reflects my interest in turning cybersecurity concepts into practic
 
 ## 🤝 Let's Connect
 
+I'm always interested in connecting with fellow students, developers, and cybersecurity enthusiasts.
+
 <p align="center">
   <a href="https://www.linkedin.com/in/sandyselim-cs/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -154,6 +156,8 @@ This project reflects my interest in turning cybersecurity concepts into practic
 </p>
 
 ---
+
+Thanks for visiting my profile! 
 
 <p align="center">
   <i>Learn. Explore. Build. Secure. 🔐</i>
