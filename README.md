@@ -2,7 +2,7 @@
 
 # Hey, I'm Sandy Selim! 👋
 
-![Profile Banner](./assets/profile-banner.png)
+![Profile Banner](assets/profile-banner.png)
 
 ### 🎓 Computer Science Student | 🔐 Cybersecurity Enthusiast | 🌐 Networking & Linux
 
